@@ -35,8 +35,7 @@ here you have to update JSON file according to your v2board panel
 Go to Your v2board Panel * Server Configration * Server * Add Communication key (Any Random) Copy that key paste in 
 Config.json token portion. put your panel domain to webapi & change node id 
 
-![](https://prnt.sc/stmfmg)
-
+![See Image ](https://prnt.sc/stmfmg)
 {
   "poseidon": {
     "panel": "v2board",         // 这一行必须存在，且不能更改
