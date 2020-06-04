@@ -81,9 +81,17 @@ It seems that 你的域名 is an IDN( Internationalized Domain Names), please in
 ## then try this 
 `~/.acme.sh/acme.sh --installcert -d 你的域名 --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
-# Install IDN 
-`apt install idn`
-and above commond again 
+Then add the domain name in chinese portion 
+`~/.acme.sh/acme.sh --issue -d uk.lidlife.net --standalone -k ec-256`
+
+Then Rub this remeber to add domain name in this comman
+
+`~/.acme.sh/acme.sh --installcert -d uk.lidlife.net --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
+
+
+# Now 
+ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
+
 # Now restart V2ray backend 
 `service v2ray restart`
 `systemctl enable v2ray`
