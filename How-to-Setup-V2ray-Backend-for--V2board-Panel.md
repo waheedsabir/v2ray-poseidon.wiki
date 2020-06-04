@@ -37,21 +37,21 @@ Config.json token portion. put your panel domain to webapi & change node id
 
 
 
-{
-  "poseidon": {
-    "panel": "v2board",         //   ^y  ^`  ^l  ^e     ^x ^|   ^l  ^t  ^m ^c  ^{  ^t 
-    "nodeId": 1,                //     ^z^d ^j^b ^b  ID  ^r^l v2board  ^g^l ^z^d  ^` ^g 
-    "checkRate": 60,            //   ^o ^z^t  ^z ^u  ^w  ^w  ^p^l     ^`    ^e^m    ^v^g    ^`^a ^t  ^h  ^`^a  ^j ^j  ^|^m ^j  ^y     ^a 
-    "webapi": "http or https://YOUR V2BOARD DOMAIN",// v2board  ^z^d ^=^= ^p^m    ^a
-    "token": "v2board token",   // v2board  ^r^l v2ray-poseidon  ^z^d ^`^z     ^f ^r 
+`{`
+  `"poseidon": {`
+    `"panel": "v2board",         //   ^y  ^`  ^l  ^e     ^x ^|   ^l  ^t  ^m ^c  ^{  ^t `
+    `"nodeId": 1,                //     ^z^d ^j^b ^b  ID  ^r^l v2board  ^g^l ^z^d  ^` ^g `
+    `"checkRate": 60,            //   ^o ^z^t  ^z ^u  ^w  ^w  ^p^l     ^`    ^e^m    ^v^g    ^`^a ^t  ^h  ^`^a  ^j ^j  ^|^m ^j  ^y     ^a `
+    `"webapi": "http or https://YOUR V2BOARD DOMAIN",// v2board  ^z^d ^=^= ^p^m    ^a`
+    `"token": "v2board token",   // v2board  ^r^l v2ray-poseidon  ^z^d ^`^z     ^f ^r `
 
-    "speedLimit": 0, //  ^j^b ^b  ^y^p ^`^=  ^m^u  ^m   ^w ^j^b/s 0         ^m ^y^p ^`^=
-    "user": {
-      "maxOnlineIPCount": 0,  //  ^t  ^h  ^p^l ^w  ^|     IP  ^u  ^y^p ^h  0         ^m ^y^p ^h 
-      "speedLimit": 0         //  ^t  ^h  ^y^p ^`^=  ^m^u  ^m   ^w ^j^b/s 0         ^m ^y^p ^`^=
-    }
-  }
-}
+    `"speedLimit": 0, //  ^j^b ^b  ^y^p ^`^=  ^m^u  ^m   ^w ^j^b/s 0         ^m ^y^p ^`^=`
+    `"user": {`
+      `"maxOnlineIPCount": 0,  //  ^t  ^h  ^p^l ^w  ^|     IP  ^u  ^y^p ^h  0         ^m ^y^p ^h `
+      `"speedLimit": 0         //  ^t  ^h  ^y^p ^`^=  ^m^u  ^m   ^w ^j^b/s 0         ^m ^y^p ^`^=`
+    `}`
+  `}`
+`}`
 
 ### Later its look something like this
 
