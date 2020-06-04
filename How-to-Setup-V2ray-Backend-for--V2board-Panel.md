@@ -36,7 +36,7 @@ Go to Your v2board Panel * Server Configration * Server * Add Communication key 
 Config.json token portion. put your panel domain to webapi & change node id 
 
 
-`{
+{
   "poseidon": {
     "panel": "v2board",         // 这一行必须存在，且不能更改
     "nodeId": 1,                // 你的节点 ID 和 v2board 里的一致
@@ -52,7 +52,7 @@ Config.json token portion. put your panel domain to webapi & change node id
 
     "localPort": 10084 // 本地 api, dokodemo-door,　监听在哪个端口，不能和服务端口相同
   }
-}`
+}
 
 
 ### Later its look something like this
