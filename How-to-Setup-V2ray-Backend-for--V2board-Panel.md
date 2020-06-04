@@ -17,6 +17,8 @@ How to Install V2ray-Poseidon (Backend for V2board)
 OR
 
 `sudo bash go.sh --version v1.5.3 # Install target version of v2ray-poseidon`
+OR
+`bash install-release.sh`
 
 #install Config.json
 
@@ -69,7 +71,8 @@ Config.json token portion. put your panel domain to webapi & change node id
   }
 }
 
-# Then install ssl
+# Now install ssl
+
 `apt-get install socat`
 
 `curl  https://get.acme.sh | sh
