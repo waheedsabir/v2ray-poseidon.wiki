@@ -19,14 +19,20 @@ OR
 `sudo bash go.sh --version v1.5.3 # Install target version of v2ray-poseidon`
 
 #install Config.json
+
 `wget -O /etc/v2ray/config.json https://raw.githubusercontent.com/ColetteContreras/v2ray-poseidon/master/docker/v2board/tcp/config.json`
 
 #Edit the v2ray config.json 
+
 open config file using this root 
+
 `nano /etc/v2ray/config.json`
+
 here you have to update JSON file according to your v2board panel
+
 Go to Your v2board Panel * Server Configration * Server * Add Communication key (Any Random) Copy that key paste in 
 Config.json token portion. put your panel URL or domain to webapi
+
 
 `{
   "poseidon": {
