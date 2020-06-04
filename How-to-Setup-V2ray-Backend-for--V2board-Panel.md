@@ -34,7 +34,7 @@ here you have to update JSON file according to your v2board panel
 
 Go to Your v2board Panel * Server Configration * Server * Add Communication key (Any Random) Copy that key paste in 
 Config.json token portion. put your panel domain to webapi & change node id 
-
+![](https://prnt.sc/stmfmg)
 
 {
   "poseidon": {
@@ -55,23 +55,7 @@ Config.json token portion. put your panel domain to webapi & change node id
 }
 
 
-### Later its look something like this
 
-{
-  "poseidon": {
-    "panel": "v2board",         //   ^y  ^`  ^l  ^e     ^x ^|   ^l  ^t  ^m ^c  ^{  ^t 
-    "nodeId": 2,                //     ^z^d ^j^b ^b  ID  ^r^l v2board  ^g^l ^z^d  ^` ^g 
-    "checkRate": 60,            //   ^o ^z^t  ^z ^u  ^w  ^w  ^p^l     ^`    ^e^m    ^v^g    ^`^a ^t  ^h  ^`^a  ^j ^j  ^|^m ^j  ^y     ^a 
-    "webapi": "https://panel.lidlife.com",// v2board  ^z^d ^=^= ^p^m    ^a
-    "token": "ausidhgnagudhga1,",   // v2board  ^r^l v2ray-poseidon  ^z^d ^`^z     ^f ^r 
-
-    "speedLimit": 0, //  ^j^b ^b  ^y^p ^`^=  ^m^u  ^m   ^w ^j^b/s 0         ^m ^y^p ^`^=
-    "user": {
-      "maxOnlineIPCount": 0,  //  ^t  ^h  ^p^l ^w  ^|     IP  ^u  ^y^p ^h  0         ^m ^y^p ^h 
-      "speedLimit": 0         //  ^t  ^h  ^y^p ^`^=  ^m^u  ^m   ^w ^j^b/s 0         ^m ^y^p ^`^=
-    }
-  }
-}
 
 # Now install ssl
 
