@@ -28,10 +28,10 @@ open config file using this root
 
 `nano /etc/v2ray/config.json`
 
-here you have to update JSON file according to your v2board panel
+here you have to update JSON file according to your v2board panel 
 
 Go to Your v2board Panel * Server Configration * Server * Add Communication key (Any Random) Copy that key paste in 
-Config.json token portion. put your panel URL or domain to webapi
+Config.json token portion. put your panel domain to webapi & change node id 
 
 
 `{
@@ -54,7 +54,7 @@ Config.json token portion. put your panel URL or domain to webapi
 {
   "poseidon": {
     "panel": "v2board",         //   ^y  ^`  ^l  ^e     ^x ^|   ^l  ^t  ^m ^c  ^{  ^t 
-    "nodeId": 1,                //     ^z^d ^j^b ^b  ID  ^r^l v2board  ^g^l ^z^d  ^` ^g 
+    "nodeId": 2,                //     ^z^d ^j^b ^b  ID  ^r^l v2board  ^g^l ^z^d  ^` ^g 
     "checkRate": 60,            //   ^o ^z^t  ^z ^u  ^w  ^w  ^p^l     ^`    ^e^m    ^v^g    ^`^a ^t  ^h  ^`^a  ^j ^j  ^|^m ^j  ^y     ^a 
     "webapi": "https://panel.lidlife.com",// v2board  ^z^d ^=^= ^p^m    ^a
     "token": "ausidhgnagudhga1,",   // v2board  ^r^l v2ray-poseidon  ^z^d ^`^z     ^f ^r 
@@ -71,20 +71,16 @@ Config.json token portion. put your panel URL or domain to webapi
 `apt-get install socat`
 
 `curl  https://get.acme.sh | sh
-~/.acme.sh/acme.sh --issue -d 你的域名 --standalone -k ec-256`
+~/.acme.sh/acme.sh --issue -d DOMAIN_NAME_SHOULD_BE_here --standalone -k ec-256`
 
 
-`~/.acme.sh/acme.sh --installcert -d 你的域名 --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
+`~/.acme.sh/acme.sh --installcert -d DOMAIN_NAME_SHOULD_BE_here  --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
-### If you face this error 
-It seems that 你的域名 is an IDN( Internationalized Domain Names), please install 'idn' command first.
-## then try this 
-`~/.acme.sh/acme.sh --installcert -d 你的域名 --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
-Then add the domain name in chinese portion 
+Just like add the domain name in this way
 `~/.acme.sh/acme.sh --issue -d uk.lidlife.net --standalone -k ec-256`
 
-Then Rub this remeber to add domain name in this comman
+Remeber to add domain name in this command line 
 
 `~/.acme.sh/acme.sh --installcert -d uk.lidlife.net --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
