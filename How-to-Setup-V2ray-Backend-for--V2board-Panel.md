@@ -34,6 +34,7 @@ here you have to update JSON file according to your v2board panel
 
 Go to Your v2board Panel * Server Configration * Server * Add Communication key (Any Random) Copy that key paste in 
 Config.json token portion. put your panel domain to webapi & change node id 
+
 ![](https://prnt.sc/stmfmg)
 
 {
