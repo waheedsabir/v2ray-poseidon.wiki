@@ -60,8 +60,10 @@ Config.json token portion. put your panel URL or domain to webapi
 
 # Then install ssl
 `apt-get install socat`
+
 `curl  https://get.acme.sh | sh
 ~/.acme.sh/acme.sh --issue -d 你的域名 --standalone -k ec-256`
+
 
 `~/.acme.sh/acme.sh --installcert -d 你的域名 --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
