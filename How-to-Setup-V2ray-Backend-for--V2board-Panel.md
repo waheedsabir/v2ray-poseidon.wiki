@@ -34,7 +34,8 @@ Go to Your v2board Panel * Server Configration * Server * Add Communication key 
 Config.json token portion. put your panel domain to webapi & change node id 
 
 
-`{
+`
+{
   "poseidon": {
     "panel": "v2board",         //   ^y  ^`  ^l  ^e     ^x ^|   ^l  ^t  ^m ^c  ^{  ^t 
     "nodeId": 1,                //     ^z^d ^j^b ^b  ID  ^r^l v2board  ^g^l ^z^d  ^` ^g 
@@ -51,6 +52,7 @@ Config.json token portion. put your panel domain to webapi & change node id
 }
 `
 ### Later its look something like this
+`
 {
   "poseidon": {
     "panel": "v2board",         //   ^y  ^`  ^l  ^e     ^x ^|   ^l  ^t  ^m ^c  ^{  ^t 
@@ -66,7 +68,7 @@ Config.json token portion. put your panel domain to webapi & change node id
     }
   }
 }
-
+`
 # Then install ssl
 `apt-get install socat`
 
