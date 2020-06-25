@@ -24,7 +24,7 @@ OR
 
 `wget -O /etc/v2ray/config.json https://raw.githubusercontent.com/ColetteContreras/v2ray-poseidon/master/docker/v2board/tcp/config.json`
 
-#Edit the v2ray config.json 
+# #Edit the v2ray config.json 
 
 open config file using this root 
 
@@ -57,13 +57,16 @@ Config.json token portion. put your panel domain to webapi & change node id
 
 
 
-# Now install ssl
+# # Now install ssl
+install curl first if there is no installation on server 
+
+`apt-get install curl`
 
 `apt-get install socat`
 
-`curl  https://get.acme.sh | sh
-~/.acme.sh/acme.sh --issue -d DOMAIN_NAME_SHOULD_BE_here --standalone -k ec-256`
+`curl  https://get.acme.sh | sh`
 
+`~/.acme.sh/acme.sh --issue -d DOMAIN_NAME_SHOULD_BE_here --standalone -k ec-256`
 
 `~/.acme.sh/acme.sh --installcert -d DOMAIN_NAME_SHOULD_BE_here  --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
@@ -76,13 +79,13 @@ Remeber to add domain name in this command line
 `~/.acme.sh/acme.sh --installcert -d uk.lidlife.net --fullchainpath /etc/v2ray/v2ray.crt --keypath /etc/v2ray/v2ray.key --ecc`
 
 
-# Now 
+# # Now 
 ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
 
-# Now restart V2ray backend 
+# # Now restart V2ray backend 
 `service v2ray restart`
 `systemctl enable v2ray`
-# Next change in Node management(V2board 
+# # Next change in Node management(V2board )
 1. Node mode > Any like uk 
 2. Select  Group which you Create for Subscription 
 3. Node Address subdomain  which you create 
@@ -90,6 +93,16 @@ ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
 5.Connection Port & Services port 443 
 6.Transfer Protocol  Websocket
 7.Parent node 'no'
+
+# Common Error 
+* v2board File root dir error permission must be 755
+* change v2board dirc permission to root to www
+* Cert Key Domain error if not change in installation CERT 
+* nodeid must be same in v2board and Config.json file 
+* subdomain must be point to the ip (Cpanel Domain wizard )You can test by using `ping vpn.example.com`
+* V2board key missing in Config.json file 
+* v2board url is missing or wrong enter 
+
  
 
 
