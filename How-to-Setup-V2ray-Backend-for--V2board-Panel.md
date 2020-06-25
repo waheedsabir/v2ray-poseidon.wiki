@@ -32,27 +32,27 @@ open config file using this root
 
 here you have to update JSON file according to your v2board panel 
 
-Go to Your v2board Panel * Server Configration * Server * Add Communication key (Any Random) Copy that key paste in 
-Config.json token portion. put your panel domain to webapi & change node id 
+Go to Your v2board Panel 
+1.Server Configuration 
+2. Server 
+3. Add Communication key (Any Random) Copy that key paste in below
+Config.json token portion. put your panel subdomain to webapi & change nodeid to 
 
 ![Json Image](https://github.com/waheedsabir/v2ray-poseidon/blob/master/download.png)
-{
-  "poseidon": {
-    "panel": "v2board",         // 这一行必须存在，且不能更改
-    "nodeId": 1,                // 你的节点 ID 和 v2board 里的一致
-    "checkRate": 60,            // 每隔多长时间同步一次配置文件、用户、上报服务器信息
-    "webapi": "http or https://YOUR V2BOARD DOMAIN",// v2board 的域名信息
-    "token": "v2board token",   // v2board 和 v2ray-poseidon 的通信密钥
 
-    "speedLimit": 0, // 节点限速 单位 字节/s 0 表示不限速
-    "user": {
-      "maxOnlineIPCount": 0,  // 用户同时在线 IP 数限制 0 表示不限制
-      "speedLimit": 0         // 用户限速 单位 字节/s 0 表示不限速
-    },
+```
+{ "poseidon": { "panel": "v2board", // 这一行必须存在，且不能更改 "nodeId": 1, // 你的节点 ID 和 v2board 里的一致 "checkRate": 60, // 每隔多长时间同步一次配置文件、用户、上报服务器信息 "webapi": "http or https://YOUR V2BOARD DOMAIN",// v2board 的域名信息 "token": "v2board token", // v2board 和 v2ray-poseidon 的通信密钥
 
-    "localPort": 10084 // 本地 api, dokodemo-door,　监听在哪个端口，不能和服务端口相同
-  }
-}
+"speedLimit": 0, // 节点限速 单位 字节/s 0 表示不限速
+"user": {
+  "maxOnlineIPCount": 0,  // 用户同时在线 IP 数限制 0 表示不限制
+  "speedLimit": 0         // 用户限速 单位 字节/s 0 表示不限速
+},
+
+"localPort": 10084 // 本地 api, dokodemo-door,　监听在哪个端口，不能和服务端口相同
+} }
+
+```
 
 
 
