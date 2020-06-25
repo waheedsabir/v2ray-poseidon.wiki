@@ -20,7 +20,7 @@ OR
 OR
 `bash install-release.sh`
 
-#install Config.json
+# #install Config.json
 
 `wget -O /etc/v2ray/config.json https://raw.githubusercontent.com/ColetteContreras/v2ray-poseidon/master/docker/v2board/tcp/config.json`
 
@@ -45,7 +45,7 @@ Config.json token portion. put your panel subdomain to webapi & change nodeid to
 "panel": "v2board", // 这一行必须存在，且不能更改
  "nodeId": 1, // 你的节点 ID 和 v2board 里的一致 change nodeid according to the V2board 
  "checkRate": 60, // 每隔多长时间同步一次配置文件、用户、上报服务器信息 
-"webapi": "http or https://YOUR V2BOARD DOMAIN",// v2board 的域名信息 change name to v2board
+"webapi": "http or https://YOUR V2BOARD DOMAIN",// v2board 的域名信息 change domain to v2board panel ex. https://panel.example.com 
 "token": "v2board token", // v2board 和 v2ray-poseidon 的通信密钥  add token key from v2board else if not exist create any random 
 
 "speedLimit": 0, // 节点限速 单位 字节/s 0 表示不限速
