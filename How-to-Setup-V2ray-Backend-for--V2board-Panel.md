@@ -85,6 +85,8 @@ ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
 # # Now restart V2ray backend 
 `service v2ray restart`
 `systemctl enable v2ray`
+`service v2ray status `check status of working or error 
+
 # # Next change in Node management(V2board )
 1. Node mode > Any like uk 
 2. Select  Group which you Create for Subscription 
@@ -102,6 +104,7 @@ ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
 * subdomain must be point to the ip (Cpanel Domain wizard )You can test by using `ping vpn.example.com`
 * V2board key missing in Config.json file 
 * v2board url is missing or wrong enter 
+* Check error using `service v2ray status`
 
  
 
