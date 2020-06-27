@@ -66,7 +66,7 @@ Run the command to install the package.
 
 ``php artisan v2board:install``
 
-_**if database connection failed occure than you have to allow permission "everyone" from database `Database > choose database > permission allow to everyone` **_
+_**if database connection failed occure than you have to allow permission "everyone" from database `Database > choose database > permission allow to everyone` **_ after installation you have to visit the site using `(htpps or http)yoursitename.com/admin`
 
 
 
