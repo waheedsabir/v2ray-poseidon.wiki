@@ -66,6 +66,10 @@ Run the command to install the package.
 
 ``php artisan v2board:install``
 
+_**if database connection failed occure than you have to allow permission "everyone" from database `Database > choose database > permission allow to everyone` **_
+
+
+
 ## 7. Configure site directory and pseudo-static
 
 After adding, edit the added site> Site directory> Running directory and select /public to save.
