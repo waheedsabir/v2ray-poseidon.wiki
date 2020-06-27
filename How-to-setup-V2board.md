@@ -80,17 +80,18 @@ After the addition is complete, edit the added site > **`URL rewrite`** and fill
 
 
 
-_
+_location /downloads {
+}
 
 location / {  
-    try_files $uri $uri/ /index.php$is_args$query_string; 
+    try_files $uri $uri/ /index.php$is_args$query_string;  
 }
 
 location ~ .*\.(js|css)?$
 {
     expires      1h;
     error_log off;
-    access_log /dev/null;
+    access_log /dev/null; 
 }_
 
 ## 8. Configure scheduled tasks
