@@ -88,6 +88,10 @@ Remeber to add domain name in this command line
 
 ```ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/```
 
+**or**
+
+```ln -s /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/```
+
 # # Now restart V2ray backend 
 
 `service v2ray restart`
