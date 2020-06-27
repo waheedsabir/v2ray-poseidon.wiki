@@ -78,8 +78,7 @@ After adding, edit the added site> Site directory> Running directory and select 
 
 After the addition is complete, edit the added site > **`URL rewrite`** and fill in the pseudo-static information.
 
-```location /downloads {
-}
+```}
 
 location / {  
     try_files $uri $uri/ /index.php$is_args$query_string; 
