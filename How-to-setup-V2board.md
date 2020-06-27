@@ -134,6 +134,16 @@ Please follow the Step # 7 if you face this type error
 **Q: Cron error **
 Most of time in installation cron job does not work due to incorrect path in **Step 8** . **`php /www/wwwroot/path/artisan`** here path mean that you have to place with your own directory path like **`php /www/wwwroot/v2board/artisan`**
 
+**Q: 500 error **
+This error probably happened due to permission issue if above permission does not work than apply these command 
+
+Change the root dir to `/www/wwwroot/ ` and apply these command 
+
+```chmod 755 -R v2board``` here v2board is website  directly name 
+
+```chown www:www -R v2board``` 
+
+
 
 
 
