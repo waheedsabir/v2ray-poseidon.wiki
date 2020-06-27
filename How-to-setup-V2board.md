@@ -78,9 +78,9 @@ After adding, edit the added site> Site directory> Running directory and select 
 
 After the addition is complete, edit the added site > **`URL rewrite`** and fill in the pseudo-static information.
 
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 
-
-_location /downloads {
+location /downloads {
 }
 
 location / {  
@@ -92,7 +92,9 @@ location ~ .*\.(js|css)?$
     expires      1h;
     error_log off;
     access_log /dev/null; 
-}_
+}
+
+++++++++++++++++++++++++++++++++++++++++++++++++++
 
 ## 8. Configure scheduled tasks
 
