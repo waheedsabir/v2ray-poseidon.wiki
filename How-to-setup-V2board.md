@@ -68,13 +68,15 @@ Run the command to install the package.
 
 _**if database connection failed occure than you have to allow permission "everyone" from database `Database > choose database > permission allow to everyone` **_ after installation you have to visit the site using `(htpps or http)yoursitename.com/admin`
 
+One more error maybe occur that is **404 Not Found** this is because you didnt give directory point you must follow the step **7**
+
 
 
 ## 7. Configure site directory and pseudo-static
 
 After adding, edit the added site> Site directory> Running directory and select /public to save.
 
-After the addition is complete, edit the added site> URL rewrite and fill in the pseudo-static information.
+After the addition is complete, edit the added site > **`URL rewrite`** and fill in the pseudo-static information.
 
 ```location /downloads {
 }
@@ -121,6 +123,10 @@ After filling in, click Add to run. Of course, you can also use the supervisor t
 
 **Q: 500 error**
 A: Check the permissions of the root directory of the site, recursively 755, to ensure that the directory has permission to write files, it may also be caused by the Redis extension is not installed or Redis is not followed. You can troubleshoot errors or enable debug mode by checking the logs under stroage/logs.
+
+**Q: 403 Not found**
+Please follow the Step # 7 if you face this type error 
+
 
 
 
