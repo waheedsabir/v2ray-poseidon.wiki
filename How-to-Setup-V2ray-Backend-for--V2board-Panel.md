@@ -12,7 +12,7 @@ How to Install V2ray-Poseidon (Backend for V2board)
 
 `curl -o go.sh -L -s https://raw.githubusercontent.com/ColetteContreras/v2ray-poseidon/master/install-release.sh`
 
-`sudo bash go.sh # Install latest version of v2ray-poseidon`
+`bash go.sh # Install latest version of v2ray-poseidon`
 
 OR
 
