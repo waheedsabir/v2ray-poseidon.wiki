@@ -78,19 +78,19 @@ After adding, edit the added site> Site directory> Running directory and select 
 
 After the addition is complete, edit the added site > **`URL rewrite`** and fill in the pseudo-static information.
 
-```location /downloads {
-}
+```location /downloads {```
+```}```
 
-location / {  
-    try_files $uri $uri/ /index.php$is_args$query_string;  
-}
+```location / {  ```
+    ```try_files $uri $uri/ /index.php$is_args$query_string;  ```
+```}```
 
-location ~ .*\.(js|css)?$
-{
-    expires      1h;
-    error_log off;
-    access_log /dev/null; 
-}```
+```location ~ .*\.(js|css)?$```
+```{```
+    ```expires      1h;```
+    ```error_log off;```
+    ```access_log /dev/null; ```
+```}```
 
 ## 8. Configure scheduled tasks
 
