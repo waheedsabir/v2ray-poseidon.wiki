@@ -88,7 +88,7 @@ Remeber to add domain name in this command line
 
 ```ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/```
 
-**or**
+**or** if hard link does not work than use symbolic link using ```-s``` 
 
 ```ln -s /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/```
 
