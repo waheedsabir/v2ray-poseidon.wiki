@@ -42,8 +42,11 @@ You can change root using
 `cd /www/wwwroot/your`
 
 _**Note : The following commands need to be executed in the site directory.**_
+
 ``chattr -i .user.ini``
+
 ``rm -rf .htaccess 404.html index.html .user.ini``
+
 _**Note : The following commands need to be executed in the site directory.**_
 
 ``git clone https://github.com/v2board/v2board.git ./``
