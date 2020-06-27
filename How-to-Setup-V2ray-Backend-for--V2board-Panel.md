@@ -85,7 +85,8 @@ Remeber to add domain name in this command line
 
 
 # # Now 
-ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
+
+```ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/```
 
 # # Now restart V2ray backend 
 
@@ -93,7 +94,9 @@ ln /etc/v2ray/v2ray.crt /etc/v2ray/v2ray.key /home/
 
 `systemctl enable v2ray`
 
-`service v2ray status `check status of working or error 
+`service v2ray status `
+
+check status of working or error 
 
 # # Next change in Node management(V2board )
 1. Node mode > Any like uk 
