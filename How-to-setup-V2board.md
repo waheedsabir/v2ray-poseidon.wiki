@@ -99,7 +99,7 @@ aaPanel> Cron.
 1. In Type of Task select Shell Script
 2. in Name of Task fill in v2board
 3. in Period select N Minutes 1 Minute
-4. in Script content fill in php /www/wwwroot/path/artisan schedule:run
+4. in Script content fill in `php /www/wwwroot/path/artisan` schedule:run _(**path = your v2board dirtector path like php /www/wwwroot/v2board/artisan**)_
 
 _According to the above information, add a scheduled task that is executed every 1 minute_
 
