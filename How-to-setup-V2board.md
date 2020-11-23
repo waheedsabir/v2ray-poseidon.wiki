@@ -20,7 +20,7 @@ aaPanel panel> App Store> find PHP 7.3 and click Setting> Install extentions > r
 ## 3.Lift the banned function in PHP 7.3
 You need to disable some Php 7.3 functions which is available in below path .
 
-aaPanel panel> App Store> find PHP 7.3 Click Setting> Disabled functions will be **`putenv`** **`_proc_open_`** **`pcntl_alarm`** **`pcntl_signaldeleted`** from the list.
+aaPanel panel> App Store> find PHP 7.3 Click Setting> Disabled functions will be **`putenv`** **`proc_open`** **`pcntl_alarm`** **`pcntl_signal`** from the list.
 
 ## 4. Add Site
 In this point you have to add a domain , you can add subdomain as well , Before adding domain make sure your domain pointing to the IP . you can test 
@@ -103,7 +103,7 @@ aaPanel> Cron.
 1. In Type of Task select Shell Script
 2. in Name of Task fill in v2board
 3. in Period select N Minutes 1 Minute
-4. in Script content fill in `php /www/wwwroot/path/artisan` schedule:run _(**path = your v2board dirtector path like `php /www/wwwroot/v2board/artisan`**)_
+4. in Script content fill in `php /www/wwwroot/DIRECTORY PATH/artisan` schedule:run _(**path = your v2board dirtector path like `php /www/wwwroot/v2board/artisan`**)_
 
 _According to the above information, add a scheduled task that is executed every 1 minute_
 
